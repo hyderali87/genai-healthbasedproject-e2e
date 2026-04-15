@@ -1,0 +1,4 @@
+inspect_config:
+  info_types:
+    - name: PERSON_NAME
+    - name: EMAIL_ADDRESS

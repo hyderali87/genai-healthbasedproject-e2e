@@ -1,0 +1,9 @@
+{
+  "name": "genai-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "test": "echo no tests yet"
+  }
+}

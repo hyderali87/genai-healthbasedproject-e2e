@@ -1,0 +1,1 @@
+Classify query as internal, external, or hybrid.

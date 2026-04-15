@@ -1,0 +1,4 @@
+events:
+  - model_promotion
+  - prompt_change
+  - external_fetch

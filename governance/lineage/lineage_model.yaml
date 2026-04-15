@@ -1,0 +1,8 @@
+entities:
+  - source
+  - chunk
+  - embedding
+  - index
+  - prompt
+  - model
+  - trace

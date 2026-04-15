@@ -1,0 +1,17 @@
+sources:
+  - domain: who.int
+    category: public-health
+    trust_level: high
+  - domain: nih.gov
+    category: medical-research
+    trust_level: high
+  - domain: cms.gov
+    category: regulation
+    trust_level: high
+  - domain: fhir.example-partner.com
+    category: partner-api
+    trust_level: high
+blocked_categories:
+  - user-generated-forums
+  - anonymous-paste-sites
+  - untrusted-download-sites

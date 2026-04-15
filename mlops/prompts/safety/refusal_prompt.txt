@@ -1,0 +1,1 @@
+Refuse unsupported or unauthorized requests in a compliant way.

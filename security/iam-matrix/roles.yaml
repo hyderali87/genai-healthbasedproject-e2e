@@ -1,0 +1,4 @@
+services:
+  api-service: [viewer]
+  rag-service: [vector-reader]
+  external-retrieval-service: [secret-accessor]

@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: context-fusion-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: context-fusion-service
+  template:
+    metadata:
+      labels:
+        app: context-fusion-service
+    spec:
+      containers:
+        - name: context-fusion-service
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          ports:
+            - containerPort: 8080
+          env:
+            - name: ENVIRONMENT
+              value: "dev"

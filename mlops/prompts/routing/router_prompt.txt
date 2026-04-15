@@ -1,0 +1,1 @@
+Route the query to internal, external, or hybrid retrieval according to policy.

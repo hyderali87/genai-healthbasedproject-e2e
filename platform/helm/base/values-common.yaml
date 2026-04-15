@@ -1,0 +1,15 @@
+global:
+  environment: dev
+  projectId: genai-dev-project
+image:
+  repository: asia-south1-docker.pkg.dev/genai-dev-project/genai-apps/app
+  tag: latest
+service:
+  port: 8080
+resources:
+  requests:
+    cpu: 250m
+    memory: 512Mi
+  limits:
+    cpu: "1"
+    memory: 1Gi

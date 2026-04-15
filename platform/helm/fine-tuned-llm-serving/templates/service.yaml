@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: fine-tuned-llm-serving
+spec:
+  selector:
+    app: fine-tuned-llm-serving
+  ports:
+    - port: 8080
+      targetPort: 8080

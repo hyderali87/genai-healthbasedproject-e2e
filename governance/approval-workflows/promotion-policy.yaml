@@ -1,0 +1,4 @@
+requirements:
+  - offline_eval_pass
+  - safety_pass
+  - canary_pass

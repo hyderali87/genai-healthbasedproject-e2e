@@ -1,0 +1,1 @@
+Do not expose PHI to unauthorized users.

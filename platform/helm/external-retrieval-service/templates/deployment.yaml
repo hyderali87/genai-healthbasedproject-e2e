@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: external-retrieval-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: external-retrieval-service
+  template:
+    metadata:
+      labels:
+        app: external-retrieval-service
+    spec:
+      containers:
+        - name: external-retrieval-service
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          ports:
+            - containerPort: 8080
+          env:
+            - name: ENVIRONMENT
+              value: "dev"

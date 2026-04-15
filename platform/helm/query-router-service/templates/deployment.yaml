@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: query-router-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: query-router-service
+  template:
+    metadata:
+      labels:
+        app: query-router-service
+    spec:
+      containers:
+        - name: query-router-service
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          ports:
+            - containerPort: 8080
+          env:
+            - name: ENVIRONMENT
+              value: "dev"

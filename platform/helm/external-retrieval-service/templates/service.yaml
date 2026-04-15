@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: external-retrieval-service
+spec:
+  selector:
+    app: external-retrieval-service
+  ports:
+    - port: 8080
+      targetPort: 8080

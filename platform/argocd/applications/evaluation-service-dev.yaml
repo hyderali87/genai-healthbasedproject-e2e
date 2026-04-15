@@ -1,0 +1,21 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: evaluation-service-dev
+  namespace: gitops
+spec:
+  project: genai-platform
+  source:
+    repoURL: https://github.com/your-org/genai-enterprise-platform.git
+    targetRevision: main
+    path: platform/helm/evaluation-service
+    helm:
+      valueFiles:
+        - values-dev.yaml
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: evaluation
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true

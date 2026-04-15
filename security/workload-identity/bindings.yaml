@@ -1,0 +1,4 @@
+bindings:
+  - namespace: application
+    ksa: api-service-ksa
+    gsa: gke-api-service

@@ -1,0 +1,3 @@
+image:
+  repository: asia-south1-docker.pkg.dev/genai-dev-project/genai-apps/guardrails-service
+  tag: dev-latest

@@ -1,0 +1,13 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: genai-platform
+  namespace: gitops
+spec:
+  sourceRepos:
+    - https://github.com/your-org/genai-enterprise-platform.git
+  destinations:
+    - namespace: application
+      server: https://kubernetes.default.svc
+    - namespace: rag
+      server: https://kubernetes.default.svc

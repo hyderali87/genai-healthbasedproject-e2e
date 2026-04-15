@@ -1,0 +1,4 @@
+accounts:
+  - gke-api-service
+  - gke-rag-service
+  - gke-llm-serving

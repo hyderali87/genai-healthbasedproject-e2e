@@ -1,0 +1,3 @@
+base_model: mistral
+method: qlora
+epochs: 1

@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fine-tuned-llm-serving
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: fine-tuned-llm-serving
+  template:
+    metadata:
+      labels:
+        app: fine-tuned-llm-serving
+    spec:
+      containers:
+        - name: fine-tuned-llm-serving
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          ports:
+            - containerPort: 8080
+          env:
+            - name: ENVIRONMENT
+              value: "dev"

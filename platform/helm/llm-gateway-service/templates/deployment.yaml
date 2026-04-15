@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: llm-gateway-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: llm-gateway-service
+  template:
+    metadata:
+      labels:
+        app: llm-gateway-service
+    spec:
+      containers:
+        - name: llm-gateway-service
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          ports:
+            - containerPort: 8080
+          env:
+            - name: ENVIRONMENT
+              value: "dev"
